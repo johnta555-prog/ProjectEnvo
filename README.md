@@ -10,7 +10,9 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 
 - Push yourself around with your hands, climb vines and swim
 - Mine 11 kinds of ore and gems, and sell them at the shop
-- Hide from the monster that walks the halls. It can't follow you into the mines.
+- Buy better pickaxes, a drill and dynamite
+- Hide from the monster that walks the halls, and watch out for the one in the lava
+- Play with up to 3 friends: type the same code on the computer in the start room. For now everyone has to be on the same home network.
 
 | | |
 |---|---|
