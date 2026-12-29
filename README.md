@@ -12,7 +12,10 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Mine 11 kinds of ore and gems, and sell them at the shop
 - Buy better pickaxes, a drill and dynamite
 - Explore a big facility and huge mines with twelve great halls
-- Escape five kinds of monsters: one sees you, one hears you, one hangs from the ceiling, one charges and one waits in the lava- Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Only share your code with people you know.
+- Take on jobs, find twelve hidden relics, rise in rank and win hats
+- Play as any of the five monsters in the sandbox, alone or against your friends
+- Escape five kinds of monsters: one sees you, one hears you, one hangs from the ceiling, one charges and one waits in the lava
+- Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Only share your code with people you know.
 - Talk to friends near you. Your microphone is off until you press in the left stick, and you can mute anyone on the computer.
 
 | | |
