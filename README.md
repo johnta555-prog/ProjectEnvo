@@ -1,6 +1,6 @@
 # Project Envo
 
-A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with your arms, in a jungle, a dark facility and a cave five layers deep. It runs on the headset by itself, with no PC needed to play.
+A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with your arms, in a dark facility, mines five layers deep and strange places high and low. It runs on the headset by itself, with no PC needed to play.
 
 **This is an early test version.**
 
@@ -12,6 +12,9 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Mine 11 kinds of ore and gems, and sell them at the shop
 - Buy better pickaxes, a drill and dynamite
 - Explore a big facility and huge mines with twelve great halls
+- Take the lifts to the Market, a frozen valley, a drowned temple and a yard high above the clouds
+- Shut doors behind you: monsters need five seconds to break them
+- Follow twelve quests, buy 30 levels, and dress up at the wardrobe
 - Take on jobs, find twelve hidden relics, rise in rank and win hats
 - Play as any of the five monsters in the sandbox, alone or against your friends
 - Escape five kinds of monsters: one sees you, one hears you, one hangs from the ceiling, one charges and one waits in the lava
