@@ -1,6 +1,6 @@
 # Project Envo
 
-A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with your arms, in a dark facility, mines five layers deep and strange places high and low. It runs on the headset by itself, with no PC needed to play.
+A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with your arms, in a dark facility, mines six layers deep and strange places high and low. It runs on the headset by itself, with no PC needed to play.
 
 **This is an early test version.**
 
@@ -9,22 +9,24 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 ## What you can do
 
 - Push yourself around with your hands, climb vines and swim
-- Mine 11 kinds of ore and gems, and sell them at the shop
+- Mine 13 kinds of ore and gems, and sell them at the shop
 - Buy better pickaxes, a drill and dynamite
-- Explore a big facility and huge mines with twelve great halls
-- Take the lifts to the Market, a frozen valley, a drowned temple and a yard high above the clouds
+- Explore a big facility and huge mines, all the way down to a sunken jungle below the lava
+- Take the lifts to the Market, a frozen valley, a drowned temple, a yard high above the clouds and the endless yellow Backrooms
+- **Be the Monster:** vote for one of 8 maps and 5 games, from Infection to Shapeshifter, for up to 6 players. Monkeys that run by themselves fill up the round.
 - Shut doors behind you: monsters need five seconds to break them
-- Follow twelve quests, buy 30 levels, and dress up at the wardrobe
+- Follow fifteen quests, buy 30 levels, and dress up at the wardrobe
 - Take on jobs, find twelve hidden relics, rise in rank and win hats
-- Play as any of the five monsters in the sandbox, alone or against your friends
-- Escape five kinds of monsters: one sees you, one hears you, one hangs from the ceiling, one charges and one waits in the lava
-- Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Only share your code with people you know.
+- Play as any of the seven monsters in the sandbox, alone or against your friends
+- Escape seven kinds of monsters, among them a caretaker with a chainsaw and a giant ape who rules the jungle
+- Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Your code comes along when you switch to another mode. Only share your code with people you know.
 - Talk to friends near you. Your microphone is off until you press in the left stick, and you can mute anyone on the computer.
 
 | | |
 |---|---|
 | ![Flooded caves](pictures/flooded.png) | ![Crystal depths](pictures/crystals.png) |
 | ![Lava core](pictures/lava.png) | ![The shop](pictures/shop.png) |
+| ![The Backrooms](pictures/backrooms.png) | ![The sunken jungle](pictures/jungle.png) |
 
 *The pictures show the Quest graphics, taken on a PC.*
 
@@ -40,7 +42,7 @@ The game isn't in the Meta store yet, so you have to install it yourself.
 
 Only install files like this from people you trust.
 
-**Warning:** this is a scary game with jump scares, blood and gore. It is not meant for young children. A red button in the start room turns the gore off. VR can make you dizzy, so stop if you feel sick.
+**Warning:** this is a horror game with jump scares, blood and very strong gore. It is not meant for young children. A red button in the start room turns the gore off. VR can make you dizzy, so stop if you feel sick.
 
 ## Found a problem?
 
