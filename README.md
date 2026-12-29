@@ -11,8 +11,8 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Push yourself around with your hands, climb vines and swim
 - Mine 11 kinds of ore and gems, and sell them at the shop
 - Buy better pickaxes, a drill and dynamite
-- Hide from the monster that walks the halls, and watch out for the one in the lava
-- Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Only share your code with people you know.
+- Explore a big facility and huge mines with twelve great halls
+- Escape five kinds of monsters: one sees you, one hears you, one hangs from the ceiling, one charges and one waits in the lava- Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Only share your code with people you know.
 - Talk to friends near you. Your microphone is off until you press in the left stick, and you can mute anyone on the computer.
 
 | | |
@@ -34,7 +34,7 @@ The game isn't in the Meta store yet, so you have to install it yourself.
 
 Only install files like this from people you trust.
 
-**Warning:** this is a scary game with a jump scare, and VR can make you dizzy. Stop if you feel sick.
+**Warning:** this is a scary game with jump scares, blood and gore. It is not meant for young children. A red button in the start room turns the gore off. VR can make you dizzy, so stop if you feel sick.
 
 ## Found a problem?
 
