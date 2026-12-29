@@ -13,6 +13,7 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Buy better pickaxes, a drill and dynamite
 - Hide from the monster that walks the halls, and watch out for the one in the lava
 - Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Only share your code with people you know.
+- Talk to friends near you. Your microphone is off until you press in the left stick, and you can mute anyone on the computer.
 
 | | |
 |---|---|
