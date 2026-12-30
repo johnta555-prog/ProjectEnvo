@@ -28,7 +28,7 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 | ![Lava core](pictures/lava.png) | ![The shop](pictures/shop.png) |
 | ![The Backrooms](pictures/backrooms.png) | ![The sunken jungle](pictures/jungle.png) |
 
-*The pictures show the Quest graphics, taken on a PC.*
+*The pictures show the Quest graphics, taken on a PC. On a Quest 2 or Quest Pro the game picks a lighter picture by itself, with fewer plants and lights.*
 
 ## How to install
 
