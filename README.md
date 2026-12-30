@@ -20,7 +20,8 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Follow eighteen quests, buy 30 levels, and dress up at the wardrobe, with skins from Snowman to Santa
 - Take on jobs, find twelve hidden relics, rise in rank and win hats
 - Play as any of the eight monsters in the sandbox, alone or against your friends
-- Escape nine kinds of monsters, among them a caretaker with a chainsaw, a hound on four legs, a giant ape who rules the jungle and the Splinter, whose arms are two long spikes
+- Go down into **the Throat**, dark drains where the Gorge lives. It is so big that it touches walls, floor and ceiling at once.
+- Escape ten kinds of monsters, among them a caretaker with a chainsaw, a hound on four legs, a giant ape who rules the jungle and the Splinter, whose arms are two long spikes
 - Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Your code comes along when you switch to another mode. Only share your code with people you know.
 - Talk to friends near you. Your microphone is off until you press in the left stick. The players board in the start room lists everyone, with a button to mute and one to report.
 
@@ -30,7 +31,7 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 | ![Lava core](pictures/lava.png) | ![The shop](pictures/shop.png) |
 | ![The Backrooms](pictures/backrooms.png) | ![The sunken jungle](pictures/jungle.png) |
 | ![Winterwood](pictures/winterwood.png) | ![The factory](pictures/factory.png) |
-| ![The hall and the gate to the mines](pictures/hall.png) | |
+| ![The hall and the gate to the mines](pictures/hall.png) | ![The Gorge in the Throat](pictures/gorge.png) |
 
 *The pictures show the Quest graphics, taken on a PC. On a Quest 2 or Quest Pro the game picks a lighter picture by itself, with fewer plants and lights.*
 
