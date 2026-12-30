@@ -1,6 +1,6 @@
 # Project Envo
 
-A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with your arms, in a dark facility, mines six layers deep and strange places high and low. It runs on the headset by itself, with no PC needed to play.
+A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with your arms, in a dark facility, mines seven layers deep and strange places high and low. It runs on the headset by itself, with no PC needed to play.
 
 **This is an early test version.**
 
@@ -8,17 +8,19 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 
 ## What you can do
 
+- **Story, the Night Shift:** find gas for five generators, open the factory, get the elevator going and find the code in the asylum. Alone or with friends.
 - Push yourself around with your hands, climb vines and swim
-- Mine 13 kinds of ore and gems, and sell them at the shop
-- Buy better pickaxes, a drill and dynamite
+- Mine 14 kinds of ore and gems, down to the uranium in the nuclear zone, and sell them at the shop
+- Buy better pickaxes, a drill, dynamite and a stun gun
+- Climb onto a green shelf when something chases you: it gives up and leaves
 - Explore a big facility and huge mines, all the way down to a sunken jungle below the lava
-- Take the lifts to the Market, a frozen valley, a drowned temple, a yard high above the clouds and the endless yellow Backrooms
-- **Be the Monster:** vote for one of 8 maps and 5 games, from Infection to Shapeshifter, for up to 6 players. Monkeys that run by themselves fill up the round.
+- Take the lifts to the Market, a frozen valley, a drowned temple, a yard high above the clouds, the endless yellow Backrooms and **Winterwood**, a snowy Christmas forest with a frozen lake, wolves and polar bears
+- **Be the Monster:** vote for one of 12 maps and 5 games, from Infection to Shapeshifter, for up to 6 players. Monkeys that run by themselves fill up the round.
 - Shut doors behind you: monsters need five seconds to break them
-- Follow fifteen quests, buy 30 levels, and dress up at the wardrobe
+- Follow eighteen quests, buy 30 levels, and dress up at the wardrobe, with skins from Snowman to Santa
 - Take on jobs, find twelve hidden relics, rise in rank and win hats
 - Play as any of the seven monsters in the sandbox, alone or against your friends
-- Escape seven kinds of monsters, among them a caretaker with a chainsaw and a giant ape who rules the jungle
+- Escape eight kinds of monsters, among them a caretaker with a chainsaw, a hound on four legs and a giant ape who rules the jungle
 - Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Your code comes along when you switch to another mode. Only share your code with people you know.
 - Talk to friends near you. Your microphone is off until you press in the left stick, and you can mute anyone on the computer.
 
@@ -27,6 +29,7 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 | ![Flooded caves](pictures/flooded.png) | ![Crystal depths](pictures/crystals.png) |
 | ![Lava core](pictures/lava.png) | ![The shop](pictures/shop.png) |
 | ![The Backrooms](pictures/backrooms.png) | ![The sunken jungle](pictures/jungle.png) |
+| ![Winterwood](pictures/winterwood.png) | ![The factory](pictures/factory.png) |
 
 *The pictures show the Quest graphics, taken on a PC. On a Quest 2 or Quest Pro the game picks a lighter picture by itself, with fewer plants and lights.*
 
