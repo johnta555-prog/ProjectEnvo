@@ -46,7 +46,7 @@ The game isn't in the Meta store yet, so you have to install it yourself.
 
 Only install files like this from people you trust.
 
-**Warning:** this is a horror game with jump scares, blood and very strong gore. It is not meant for young children. A red button in the start room turns the gore off. VR can make you dizzy, so stop if you feel sick.
+**Warning:** this is a horror game with jump scares. It is not meant for young children. The blood and very strong gore are off when you start. A red button in the start room turns them on. VR can make you dizzy, so stop if you feel sick.
 
 ## Found a problem?
 
