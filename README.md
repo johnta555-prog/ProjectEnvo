@@ -9,24 +9,27 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 ## What you can do
 
 - **Story, the Night Shift:** find gas for five generators, open the factory, get the elevator going and find the code in the asylum. Alone or with friends.
-- Push yourself around with your hands, climb vines and swim
+- Start in a big brick lobby with a glass roof and take the stairs down into the facility
+- Push yourself around with your hands, leap with the left stick, climb vines and swim
 - Mine 14 kinds of ore and gems, down to the uranium in the nuclear zone, and sell them at the shop
 - Buy better pickaxes, a drill, dynamite and a stun gun
 - Climb onto a green shelf when something chases you: it gives up and leaves
-- Explore a big facility and huge mines, all the way down to a sunken jungle below the lava
-- Take the lifts to the Market, a frozen valley, a drowned temple, a yard high above the clouds, the endless yellow Backrooms and **Winterwood**, a snowy Christmas forest with a frozen lake, wolves and polar bears
+- Explore a huge facility, with a bath, a library, a laboratory, prison cells and a station, and mines with great halls, all the way down to a sunken jungle below the lava
+- Take the lifts to the Market, a frozen valley, a drowned temple, a yard high above the clouds, the endless yellow Backrooms and **Winterwood**, a wide Christmas forest in a blizzard, with a frozen lake, wolves and polar bears. Follow the lanterns.
 - **Be the Monster:** vote for one of 12 maps and 5 games, from Infection to Shapeshifter, for up to 6 players. Monkeys that run by themselves fill up the round.
 - Shut doors behind you: monsters need five seconds to break them
-- Follow eighteen quests, buy 30 levels, and dress up at the wardrobe, with skins from Snowman to Santa
+- Follow eighteen quests, buy 30 levels, and dress up at the wardrobe, with ten skins from Snowman and Santa to penguin, wolf and yeti
 - Take on jobs, find twelve hidden relics, rise in rank and win hats
 - Play as any of the eight monsters in the sandbox, alone or against your friends
 - Go down into **the Throat**, dark drains where the Gorge lives. It is so big that it touches walls, floor and ceiling at once.
+- Listen for the hunter: it can follow you without a sound, and then it comes on all fours
 - Escape ten kinds of monsters, among them a caretaker with a chainsaw, a hound on four legs, a giant ape who rules the jungle and the Splinter, whose arms are two long spikes
 - Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Your code comes along when you switch to another mode. Only share your code with people you know.
 - Talk to friends near you. Your microphone is off until you press in the left stick. The players board in the start room lists everyone, with a button to mute and one to report.
 
 | | |
 |---|---|
+| ![The new lobby](pictures/lobby.png) | ![A hut in the blizzard](pictures/hut.png) |
 | ![Flooded caves](pictures/flooded.png) | ![Crystal depths](pictures/crystals.png) |
 | ![Lava core](pictures/lava.png) | ![The shop](pictures/shop.png) |
 | ![The Backrooms](pictures/backrooms.png) | ![The sunken jungle](pictures/jungle.png) |
