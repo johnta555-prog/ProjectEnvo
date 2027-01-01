@@ -10,6 +10,9 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 
 - **Story, the Night Shift:** find gas for five generators, open the factory, get the elevator going and find the code in the asylum. Alone or with friends.
 - Start in a big brick lobby with a glass roof and take the stairs down into the facility
+- **Disaster nights:** every few minutes something goes wrong. Dive through flooded halls to shut the valves, find the switches in a blackout, or dig yourself out when the mines fall in.
+- **Save your friends:** a caught friend is dragged to a nest. You have 60 seconds to find it and pull them free.
+- **The hunter learns:** hide in vents too often and it starts reaching into them.
 - Push yourself around with your hands, leap with the left stick, climb vines and swim
 - Mine 14 kinds of ore and gems, down to the uranium in the nuclear zone, and sell them at the shop
 - Buy better pickaxes, a drill, dynamite and a stun gun
@@ -30,6 +33,7 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 | | |
 |---|---|
 | ![The new lobby](pictures/lobby.png) | ![A hut in the blizzard](pictures/hut.png) |
+| ![Saving a friend from a nest](pictures/nest.png) | ![A valve in the flood](pictures/valve.png) |
 | ![Flooded caves](pictures/flooded.png) | ![Crystal depths](pictures/crystals.png) |
 | ![Lava core](pictures/lava.png) | ![The shop](pictures/shop.png) |
 | ![The Backrooms](pictures/backrooms.png) | ![The sunken jungle](pictures/jungle.png) |
