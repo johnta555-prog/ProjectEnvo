@@ -1,14 +1,16 @@
 # Project Envo
 
-A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with your arms, in a dark facility, mines seven layers deep and strange places high and low. It runs on the headset by itself, with no PC needed to play.
+A VR game for the Meta Quest. You're an Envo, a monkey with a number instead of a name, who runs, climbs and swims with your arms, in a dark facility, mines seven layers deep and strange places high and low. It runs on the headset by itself, with no PC needed to play.
 
 **This is an early test version.**
 
-![Three monkeys on the run from the Hunter](pictures/monkeys.png)
+![Three Envos on the run from the Hunter](pictures/monkeys.png)
 
 ## What you can do
 
 - **Story, the Night Shift:** find gas for five generators, open the factory, get the elevator going and find the code in the asylum. Alone or with friends.
+- **Chapter 2, The Way Down:** six long missions, each in a map of its own. Repair a radio while something listens, drain a flooded ward, mix a cure, ride the last mine train, find out who of five survivors is lying, and stop three hearts. Two endings, hidden pages, and a hard mode with one life.
+- **Your baby Envo:** it follows you, and you can stroke it, hold it and carry it on your shoulder. Nothing can hurt it.
 - Start in a big brick lobby with a glass roof and take the stairs down into the facility
 - **Don't Splash:** cross eight huge tiled pools, almost 750 metres in all, on platforms that fall three seconds after you touch them. Islands with green lights are safe. An insanely fast angler comes to every splash, and from level 5 on it hears your voice. For up to 6 players.
 - **Disaster nights:** every few minutes something goes wrong. Dive through flooded halls to shut the valves, find the switches in a blackout, or dig yourself out when the mines fall in.
@@ -24,7 +26,7 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Climb onto a green shelf when something chases you: it gives up and leaves
 - Explore a huge facility, with a bath, a library, a laboratory, prison cells and a station, and mines with great halls, all the way down to a sunken jungle below the lava
 - Take the lifts to the Market, a frozen valley, a drowned temple, a yard high above the clouds, the endless yellow Backrooms and **Winterwood**, a wide Christmas forest in a blizzard, with a frozen lake, wolves and polar bears. Follow the lanterns.
-- **Be the Monster:** vote for one of 12 maps and 5 games, from Infection to Shapeshifter, for up to 6 players. Monkeys that run by themselves fill up the round.
+- **Be the Monster:** vote for one of 12 maps and 5 games, from Infection to Shapeshifter, for up to 6 players. Envos that run by themselves fill up the round.
 - Shut doors behind you: monsters need five seconds to break them
 - Follow eighteen quests, buy 30 levels, and dress up at the wardrobe, with ten skins from Snowman and Santa to penguin, wolf and yeti
 - Take on jobs, find twelve hidden relics, rise in rank and win hats
@@ -38,6 +40,8 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 
 | | |
 |---|---|
+| ![The baby Envo](pictures/baby.png) | ![The last train](pictures/train.png) |
+| ![The flooded ward](pictures/ward.png) | ![One of the three hearts](pictures/heart.png) |
 | ![The new lobby](pictures/lobby.png) | ![A hut in the blizzard](pictures/hut.png) |
 | ![Saving a friend from a nest](pictures/nest.png) | ![A valve in the flood](pictures/valve.png) |
 | ![The shop upstairs](pictures/shop2.png) | ![The Listener](pictures/listener.png) |
