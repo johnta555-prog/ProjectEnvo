@@ -14,6 +14,8 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - **Save your friends:** a caught friend is dragged to a nest. You have 60 seconds to find it and pull them free.
 - **The hunter learns:** hide in vents too often and it starts reaching into them.
 - Push yourself around with your hands, leap with the left stick, climb vines and swim
+- Get lost in huge mines: climb down wooden shafts, cross the rope bridge over **the Abyss**, or jump into a deep dark crack and see where you land
+- Break ore lumps of three sizes into one, three or five pieces. Every piece has its own size, from tiny to huge, and its own price.
 - Mine 14 kinds of ore and gems, down to the uranium in the nuclear zone, and sell them at the shop
 - Buy better pickaxes, a drill, dynamite and a stun gun
 - Climb onto a green shelf when something chases you: it gives up and leaves
@@ -27,13 +29,14 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Go down into **the Throat**, dark drains where the Gorge lives. It is so big that it touches walls, floor and ceiling at once.
 - Listen for the hunter: it can follow you without a sound, and then it comes on all fours
 - Escape ten kinds of monsters, among them a caretaker with a chainsaw, a hound on four legs, a giant ape who rules the jungle and the Splinter, whose arms are two long spikes
-- Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Your code comes along when you switch to another mode. Only share your code with people you know.
+- Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Your code comes along when you switch to another mode. Your last rooms are one push away, your left wrist shows where your friends are, and the players board takes you to them. Only share your code with people you know.
 - Talk to friends near you. Your microphone is off until you press in the left stick. The players board in the start room lists everyone, with a button to mute and one to report.
 
 | | |
 |---|---|
 | ![The new lobby](pictures/lobby.png) | ![A hut in the blizzard](pictures/hut.png) |
 | ![Saving a friend from a nest](pictures/nest.png) | ![A valve in the flood](pictures/valve.png) |
+| ![A mineshaft](pictures/shaft.png) | ![The bridge over the Abyss](pictures/bridge.png) |
 | ![Flooded caves](pictures/flooded.png) | ![Crystal depths](pictures/crystals.png) |
 | ![Lava core](pictures/lava.png) | ![The shop](pictures/shop.png) |
 | ![The Backrooms](pictures/backrooms.png) | ![The sunken jungle](pictures/jungle.png) |
