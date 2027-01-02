@@ -18,7 +18,9 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Get lost in huge mines: climb down wooden shafts, cross the rope bridge over **the Abyss**, or jump into a deep dark crack and see where you land
 - Break ore lumps of three sizes into one, three or five pieces. Every piece has its own size, from tiny to huge, and its own price.
 - Mine 14 kinds of ore and gems, down to the uranium in the nuclear zone, and sell them at the shop
-- Buy better pickaxes, a drill, dynamite and a stun gun
+- **The shop** beside the start: hats, glasses and skins on long tables, and real-looking pickaxes, a drill and dynamite
+- **Five backpacks** to buy: let one go behind your back to wear it, take it off, reach inside, or sell it with everything in it
+- Mix your own color on the computer, and turn in snaps, smoothly or only with your body
 - Climb onto a green shelf when something chases you: it gives up and leaves
 - Explore a huge facility, with a bath, a library, a laboratory, prison cells and a station, and mines with great halls, all the way down to a sunken jungle below the lava
 - Take the lifts to the Market, a frozen valley, a drowned temple, a yard high above the clouds, the endless yellow Backrooms and **Winterwood**, a wide Christmas forest in a blizzard, with a frozen lake, wolves and polar bears. Follow the lanterns.
@@ -29,7 +31,8 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 - Play as any of the eight monsters in the sandbox, alone or against your friends
 - Go down into **the Throat**, dark drains where the Gorge lives. It is so big that it touches walls, floor and ceiling at once.
 - Listen for the hunter: it can follow you without a sound, and then it comes on all fours
-- Escape ten kinds of monsters, among them a caretaker with a chainsaw, a hound on four legs, a giant ape who rules the jungle and the Splinter, whose arms are two long spikes
+- Escape ten kinds of monsters, among them the Hunter, a wendigo with black antlers, the Listener, a spider with an ear for a head, a caretaker with a chainsaw, a hound on four legs, a giant ape who rules the jungle and the Splinter, a thing of bark with two long spikes
+- **Public lobbies:** one push on the computer brings you into a lobby with a free place, or opens one for others. Your microphone starts off there, and everybody can be muted and reported.
 - Play with up to 3 friends: type the same code on the computer in the start room. It works over the internet, as long as everyone has the same version. Your code comes along when you switch to another mode. Your last rooms are one push away, your left wrist shows where your friends are, and the players board takes you to them. Only share your code with people you know.
 - Talk to friends near you. Your microphone is off until you press in the left stick. The players board in the start room lists everyone, with a button to mute and one to report.
 
@@ -37,6 +40,8 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 |---|---|
 | ![The new lobby](pictures/lobby.png) | ![A hut in the blizzard](pictures/hut.png) |
 | ![Saving a friend from a nest](pictures/nest.png) | ![A valve in the flood](pictures/valve.png) |
+| ![The shop upstairs](pictures/shop2.png) | ![The Listener](pictures/listener.png) |
+| ![The Splinter](pictures/splinter.png) | ![Backpacks](pictures/backpacks.png) |
 | ![Don't Splash](pictures/pools.png) | ![The angler](pictures/angler.png) |
 | ![A mineshaft](pictures/shaft.png) | ![The bridge over the Abyss](pictures/bridge.png) |
 | ![Flooded caves](pictures/flooded.png) | ![Crystal depths](pictures/crystals.png) |
