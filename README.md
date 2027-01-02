@@ -10,7 +10,7 @@ A VR game for the Meta Quest. You're a monkey who runs, climbs and swims with yo
 
 - **Story, the Night Shift:** find gas for five generators, open the factory, get the elevator going and find the code in the asylum. Alone or with friends.
 - Start in a big brick lobby with a glass roof and take the stairs down into the facility
-- **Don't Splash:** cross eight endless tiled pools on platforms that fall three seconds after you touch them. An insanely fast angler comes to every splash, and from level 5 on it hears your voice. For up to 6 players.
+- **Don't Splash:** cross eight huge tiled pools, almost 750 metres in all, on platforms that fall three seconds after you touch them. Islands with green lights are safe. An insanely fast angler comes to every splash, and from level 5 on it hears your voice. For up to 6 players.
 - **Disaster nights:** every few minutes something goes wrong. Dive through flooded halls to shut the valves, find the switches in a blackout, or dig yourself out when the mines fall in.
 - **Save your friends:** a caught friend is dragged to a nest. You have 60 seconds to find it and pull them free.
 - **The hunter learns:** hide in vents too often and it starts reaching into them.
